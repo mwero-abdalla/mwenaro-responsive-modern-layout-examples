@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fluid layout</title>
+    <style>
+      :root {
+        --bg: #f3f6f8;
+        --panel: #ffffff;
+        --panel-soft: #f6fbfd;
+        --text: #122026;
+        --muted: #5f7178;
+        --accent: #0f766e;
+        --accent-2: #164e63;
+        --radius: 14px;
+        --shadow: 0 12px 30px rgba(18, 32, 38, 0.08);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at 10% 10%, #d9f5f1 0%, transparent 35%),
+          radial-gradient(circle at 90% 90%, #d7ecf4 0%, transparent 38%),
+          var(--bg);
+      }
+
+      .container {
+        width: min(94%, 1100px);
+        margin: 2rem auto;
+        min-height: calc(100vh - 4rem);
+        display: flex;
+
+        gap: 1rem;
+      }
+
+      .col {
+        background: var(--panel);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+      }
+
+      .col-1 {
+        padding: 1rem;
+        align-self: start;
+        position: sticky;
+        top: 1rem;
+      }
+
+      .section-title {
+        margin: 0 0 0.25rem;
+        font-size: 1.05rem;
+      }
+
+      .section-copy {
+        margin: 0 0 1rem;
+        color: var(--muted);
+        line-height: 1.45;
+      }
+
+      .resource-list {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 1.2rem;
+      }
+
+      .resource-list li + li {
+        margin-top: 0.5rem;
+      }
+
+      .resource-list a {
+        color: var(--accent-2);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .resource-list a:hover {
+        text-decoration: underline;
+      }
+
+      .tip-box {
+        background: var(--panel-soft);
+        border-left: 4px solid var(--accent);
+        border-radius: 10px;
+        padding: 0.8rem;
+        margin-top: 1rem;
+        font-size: 0.95rem;
+      }
+
+      .col-2 {
+        padding: 1.2rem;
+      }
+
+      .main-header h1 {
+        margin: 0;
+        font-size: clamp(1.4rem, 1.7vw + 1rem, 2.3rem);
+      }
+
+      .main-header p {
+        color: var(--muted);
+        line-height: 1.5;
+        margin-bottom: 1.2rem;
+      }
+
+      .cards {
+        container-type: inline-size;
+        container-name: test-cards;
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      .card {
+        border: 1px solid #dce7ec;
+        border-radius: 12px;
+        overflow: hidden;
+        background: #fff;
+        width: 43%;
+      }
+
+      .card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .card-content {
+        padding: 0.8rem;
+      }
+
+      .card-content h3 {
+        margin: 0 0 0.4rem;
+        font-size: 1rem;
+      }
+
+      .card-content p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.5;
+        font-size: 0.95rem;
+      }
+
+      .quick-links {
+        margin-top: 1.2rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+      }
+
+      .quick-links a {
+        text-decoration: none;
+        padding: 0.5rem 0.8rem;
+        border-radius: 999px;
+        border: 1px solid #bedde6;
+        color: var(--accent-2);
+        font-size: 0.92rem;
+        font-weight: 600;
+      }
+
+      .quick-links a:hover {
+        background: #edf8fc;
+      }
+
+      @container test-cards (max-width: 400px) {
+        .card {
+          width: 100%;
+          
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <aside class="col-1 col">
+        <h2 class="section-title">Layout Navigator</h2>
+        <p class="section-copy">
+          Use these shortcuts while learning fluid layout patterns.
+        </p>
+
+        <ul class="resource-list">
+          <li><a href="../fluid-layouts.html">Fluid Layout Basics</a></li>
+          <li><a href="../container-queries.html">Container Queries</a></li>
+          <li>
+            <a href="../responsive-typography.html">Responsive Typography</a>
+          </li>
+          <li><a href="../responsive-images.html">Responsive Images</a></li>
+          <li><a href="../index.html">Back to Home</a></li>
+        </ul>
+
+        <div class="tip-box">
+          <strong>Practice Prompt:</strong> shrink your browser to ~360px and
+          confirm this sidebar stacks above content without horizontal scroll.
+        </div>
+      </aside>
+
+      <main class="col-2 col">
+        <header class="main-header">
+          <h1>Fluid Content Area</h1>
+          <p>
+            This section demonstrates how text, links, and visual cards can
+            adapt naturally as the viewport changes. Cards below are built with
+            a responsive grid and maintain readable spacing from phone to
+            desktop.
+          </p>
+        </header>
+
+        <section class="cards" aria-label="Responsive cards showcase">
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80"
+              alt="Mountain landscape with a valley"
+            />
+            <div class="card-content">
+              <h3>Scalable Hero Media</h3>
+              <p>
+                Use <code>object-fit: cover</code> and fixed aspect previews to
+                avoid awkward stretching at different widths.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80"
+              alt="Coastline seen from above"
+            />
+            <div class="card-content">
+              <h3>Readable Content Rhythm</h3>
+              <p>
+                Keep paragraphs short and spacing consistent so dense layouts
+                still feel calm on small screens.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1482192505345-5655af888cc4?auto=format&fit=crop&w=900&q=80"
+              alt="Open notebook and laptop on a desk"
+            />
+            <div class="card-content">
+              <h3>Component-First Design</h3>
+              <p>
+                Build repeatable cards so sections can expand without custom CSS
+                for every new piece of content.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <nav class="quick-links" aria-label="More layout references">
+          <a href="../grid-layouts.html">Explore Grid Patterns</a>
+          <a href="../flexbox-layouts.html">Explore Flexbox Patterns</a>
+          <a href="../media-queries.html">Media Query Examples</a>
+        </nav>
+      </main>
+    </div>
+  </body>
+</html>
