@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox Layouts | Responsive Design Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/flexbox-layouts.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-bar">
+        <a class="brand" href="index.html">Responsive Design Lab</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Overview</a>
+          <a href="fluid-layouts.html">Fluid layouts</a>
+          <a href="media-queries.html">Media queries</a>
+          <a href="responsive-typography.html">Typography</a>
+          <a href="responsive-images.html">Images</a>
+          <a href="navigation-patterns.html">Navigation</a>
+          <a href="clamp.html">Clamp()</a>
+          <a href="container-queries.html">Container queries</a>
+          <a aria-current="page" href="flexbox-layouts.html">Flexbox</a>
+          <a href="grid-layouts.html">Grid</a>
+          <a href="aspect-ratio.html">Aspect ratio</a>
+          <a href="exercises.html">Exercises</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="lesson-page shell">
+      <section class="lesson-hero">
+        <p class="eyebrow">Lesson 8</p>
+        <h1>Flexbox layouts</h1>
+        <p class="lead">Teach how flexbox helps items align, wrap, and distribute space when the screen gets narrower.</p>
+      </section>
+
+      <div class="lesson-grid">
+        <article class="lesson-card">
+          <h2>What to highlight</h2>
+          <ul>
+            <li>Flexbox works well for one-dimensional layouts.</li>
+            <li>Items can wrap naturally when space runs out.</li>
+            <li>Alignment and spacing are easy to control with a few properties.</li>
+          </ul>
+        </article>
+        <aside class="lesson-note">
+          <h2>Teaching angle</h2>
+          <p>Show how a row of cards becomes a wrapped stack without changing the HTML structure.</p>
+        </aside>
+      </div>
+
+      <section class="lesson-card" style="margin-top: 1rem;">
+        <h2>Flexbox demo</h2>
+        <div class="lesson-demo flexbox-demo">
+          <span>Item 1</span>
+          <span>Item 2</span>
+          <span>Item 3</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
