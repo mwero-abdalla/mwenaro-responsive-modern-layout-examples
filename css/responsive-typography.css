@@ -1,0 +1,15 @@
+.typography-demo {
+  padding: 2rem;
+  text-align: center;
+  background: linear-gradient(160deg, rgba(15, 118, 110, 0.12), rgba(255, 255, 255, 0.92));
+}
+
+.typography-demo p {
+  margin: 0;
+  max-width: 14ch;
+  font-size: clamp(1.6rem, 4vw, 3rem);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  color: var(--accent-strong);
+}

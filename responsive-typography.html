@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Typography | Responsive Design Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/responsive-typography.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-bar">
+        <a class="brand" href="index.html">Responsive Design Lab</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Overview</a>
+          <a href="fluid-layouts.html">Fluid layouts</a>
+          <a href="media-queries.html">Media queries</a>
+          <a aria-current="page" href="responsive-typography.html">Typography</a>
+          <a href="responsive-images.html">Images</a>
+          <a href="navigation-patterns.html">Navigation</a>
+          <a href="clamp.html">Clamp()</a>
+          <a href="container-queries.html">Container queries</a>
+          <a href="flexbox-layouts.html">Flexbox</a>
+          <a href="grid-layouts.html">Grid</a>
+          <a href="aspect-ratio.html">Aspect ratio</a>
+          <a href="exercises.html">Exercises</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="lesson-page shell">
+      <section class="lesson-hero">
+        <p class="eyebrow">Lesson 3</p>
+        <h1>Responsive typography</h1>
+        <p class="lead">
+          This page focuses on readable text: consistent line length, flexible font sizes, and
+          comfortable spacing across device sizes.
+        </p>
+      </section>
+
+      <div class="lesson-grid">
+        <article class="lesson-card">
+          <h2>What to teach</h2>
+          <ul>
+            <li>Use fluid type scales instead of fixed pixel sizes everywhere.</li>
+            <li>Keep headings bold and compact, but let body text breathe.</li>
+            <li>Measure readability by line length and spacing, not only font size.</li>
+          </ul>
+        </article>
+        <aside class="lesson-note">
+          <h2>Quick check</h2>
+          <p>
+            Ask students whether a paragraph still feels easy to scan after changing viewport
+            width.
+          </p>
+        </aside>
+      </div>
+
+      <section class="lesson-card typography-demo-card" style="margin-top: 1rem;">
+        <h2>Type scale demo</h2>
+        <div class="lesson-demo typography-demo">
+          <p>Readable heading and body text</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
