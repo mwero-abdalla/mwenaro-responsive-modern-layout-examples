@@ -1,0 +1,22 @@
+.container-shell {
+  container-type: inline-size;
+}
+
+.container-demo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.container-card {
+  padding: 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(18, 32, 51, 0.12);
+}
+
+@container (max-width: 520px) {
+  .container-demo {
+    grid-template-columns: 1fr;
+  }
+}
