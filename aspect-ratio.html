@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aspect Ratio | Responsive Design Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/aspect-ratio.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-bar">
+        <a class="brand" href="index.html">Responsive Design Lab</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Overview</a>
+          <a href="fluid-layouts.html">Fluid layouts</a>
+          <a href="media-queries.html">Media queries</a>
+          <a href="responsive-typography.html">Typography</a>
+          <a href="responsive-images.html">Images</a>
+          <a href="navigation-patterns.html">Navigation</a>
+          <a href="clamp.html">Clamp()</a>
+          <a href="container-queries.html">Container queries</a>
+          <a href="flexbox-layouts.html">Flexbox</a>
+          <a href="grid-layouts.html">Grid</a>
+          <a aria-current="page" href="aspect-ratio.html">Aspect ratio</a>
+          <a href="exercises.html">Exercises</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="lesson-page shell">
+      <section class="lesson-hero">
+        <p class="eyebrow">Lesson 10</p>
+        <h1>Aspect ratio</h1>
+        <p class="lead">Teach how aspect-ratio helps media and cards keep the right shape across screen sizes.</p>
+      </section>
+
+      <div class="lesson-grid">
+        <article class="lesson-card">
+          <h2>What to highlight</h2>
+          <ul>
+            <li>Aspect ratio preserves shape without fixed heights.</li>
+            <li>It works well for images, cards, and embedded content.</li>
+            <li>It prevents layout shifts as content loads.</li>
+          </ul>
+        </article>
+        <aside class="lesson-note">
+          <h2>Teaching angle</h2>
+          <p>Compare a fixed-height box with an aspect-ratio box so students can see the difference immediately.</p>
+        </aside>
+      </div>
+
+      <section class="lesson-card" style="margin-top: 1rem;">
+        <h2>Aspect ratio demo</h2>
+        <div class="lesson-demo ratio-demo">
+          <span>16:9 panel</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
