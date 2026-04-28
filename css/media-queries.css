@@ -1,0 +1,29 @@
+.query-demo {
+  min-height: 280px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.query-demo::before,
+.query-demo::after {
+  content: "";
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.1);
+}
+
+.query-demo::before {
+  display: block;
+}
+
+.query-demo::after {
+  display: block;
+}
+
+@media (max-width: 760px) {
+  .query-demo {
+    grid-template-columns: 1fr;
+  }
+}
