@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercises | Responsive Design Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/exercises.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-bar">
+        <a class="brand" href="index.html">Responsive Design Lab</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Overview</a>
+          <a href="fluid-layouts.html">Fluid layouts</a>
+          <a href="media-queries.html">Media queries</a>
+          <a href="responsive-typography.html">Typography</a>
+          <a href="responsive-images.html">Images</a>
+          <a href="navigation-patterns.html">Navigation</a>
+          <a href="clamp.html">Clamp()</a>
+          <a href="container-queries.html">Container queries</a>
+          <a href="flexbox-layouts.html">Flexbox</a>
+          <a href="grid-layouts.html">Grid</a>
+          <a href="aspect-ratio.html">Aspect ratio</a>
+          <a aria-current="page" href="exercises.html">Exercises</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="lesson-page shell">
+      <section class="lesson-hero">
+        <p class="eyebrow">Practice Studio</p>
+        <h1>Exercises and capstone challenge</h1>
+        <p class="lead">
+          Use these tasks after each lesson to check understanding. End with one full multi-page
+          responsive project that combines everything.
+        </p>
+      </section>
+
+      <section class="exercise-board">
+        <article class="exercise-item">
+          <h2>1. Fluid layouts</h2>
+          <p>Build a two-column layout that becomes one column on small screens without fixed widths.</p>
+          <ul>
+            <li>Use percentages or fr units for columns.</li>
+            <li>Add max-width to control readability.</li>
+            <li>Test at phone, tablet, and desktop widths.</li>
+          </ul>
+        </article>
+
+        <article class="exercise-item">
+          <h2>2. Media queries</h2>
+          <p>Create three breakpoints and change spacing, columns, and card alignment at each point.</p>
+          <ul>
+            <li>Mobile first baseline.</li>
+            <li>Tablet adjustment.</li>
+            <li>Desktop enhancement.</li>
+          </ul>
+        </article>
+
+        <article class="exercise-item">
+          <h2>3. Typography + clamp()</h2>
+          <p>Make a heading and body scale fluidly with clamp while keeping comfortable line length.</p>
+          <ul>
+            <li>Use clamp for h1, h2, and paragraph text.</li>
+            <li>Keep line length around readable ranges.</li>
+            <li>Compare fixed sizes vs clamp sizes.</li>
+          </ul>
+        </article>
+
+        <article class="exercise-item">
+          <h2>4. Responsive images + aspect ratio</h2>
+          <p>Create an image card grid where images never overflow and maintain a consistent shape.</p>
+          <ul>
+            <li>Use max-width: 100%.</li>
+            <li>Use aspect-ratio for image wrappers.</li>
+            <li>Use object-fit to control crop behavior.</li>
+          </ul>
+        </article>
+
+        <article class="exercise-item">
+          <h2>5. Navigation patterns</h2>
+          <p>Implement a navigation that wraps or stacks cleanly as space becomes limited.</p>
+          <ul>
+            <li>Show active state for current page.</li>
+            <li>Keep links touch-friendly.</li>
+            <li>Confirm readability at narrow widths.</li>
+          </ul>
+        </article>
+
+        <article class="exercise-item">
+          <h2>6. Flexbox vs grid</h2>
+          <p>Use flexbox for one-dimensional rows and grid for two-dimensional card layouts.</p>
+          <ul>
+            <li>Flexbox section with wrapping items.</li>
+            <li>Grid section with auto-fit tracks.</li>
+            <li>Write one sentence explaining why each was chosen.</li>
+          </ul>
+        </article>
+
+        <article class="exercise-item">
+          <h2>7. Container queries</h2>
+          <p>Build a reusable card component that changes layout based on its container width.</p>
+          <ul>
+            <li>Set container-type on parent.</li>
+            <li>Switch card layout at a container threshold.</li>
+            <li>Place the same card in wide and narrow containers.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="capstone">
+        <h2>Capstone: Build a complete responsive mini-site</h2>
+        <p>
+          Build a 3-page website for a fictional school club, product, or portfolio. The pages can
+          be Home, About, and Contact (or similar).
+        </p>
+
+        <h3>Required checklist</h3>
+        <ul>
+          <li>Use one shared stylesheet and at least two page-specific stylesheets.</li>
+          <li>Use fluid layout units and at least two viewport breakpoints.</li>
+          <li>Use clamp for at least two text sizes.</li>
+          <li>Use responsive images with at least one aspect-ratio wrapper.</li>
+          <li>Use flexbox in one section and grid in another.</li>
+          <li>Use at least one container query in a reusable component.</li>
+          <li>Include a responsive navigation visible on all pages.</li>
+        </ul>
+
+        <h3>Submission goal</h3>
+        <p>
+          The final site should feel usable on mobile, tablet, and desktop, with no horizontal
+          scrolling and no overlapping content.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

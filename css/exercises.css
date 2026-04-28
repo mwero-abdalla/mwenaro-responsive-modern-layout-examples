@@ -1,0 +1,58 @@
+.exercise-board {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.exercise-item {
+  grid-column: span 6;
+  padding: 1.2rem;
+  border-radius: 20px;
+  border: 1px solid rgba(18, 32, 51, 0.12);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
+}
+
+.exercise-item h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.25rem;
+  letter-spacing: -0.03em;
+}
+
+.exercise-item p {
+  margin: 0 0 0.8rem;
+  color: var(--muted);
+}
+
+.exercise-item ul,
+.capstone ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--muted);
+}
+
+.exercise-item li + li,
+.capstone li + li {
+  margin-top: 0.4rem;
+}
+
+.capstone {
+  margin-top: 1.2rem;
+  padding: 1.2rem;
+  border-radius: 20px;
+  border: 1px solid rgba(18, 32, 51, 0.12);
+  background: linear-gradient(160deg, rgba(15, 118, 110, 0.08), rgba(255, 255, 255, 0.95));
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
+}
+
+.capstone h2,
+.capstone h3 {
+  margin-top: 0;
+  letter-spacing: -0.03em;
+}
+
+@media (max-width: 900px) {
+  .exercise-item {
+    grid-column: span 12;
+  }
+}
