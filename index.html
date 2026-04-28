@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Design Lab</title>
+    <meta
+      name="description"
+      content="A teaching site for learning responsive design concepts through dedicated lesson pages."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-bar">
+        <a class="brand" href="index.html">Responsive Design Lab</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a aria-current="page" href="index.html">Overview</a>
+          <a href="fluid-layouts.html">Fluid layouts</a>
+          <a href="media-queries.html">Media queries</a>
+          <a href="responsive-typography.html">Typography</a>
+          <a href="responsive-images.html">Images</a>
+          <a href="navigation-patterns.html">Navigation</a>
+          <a href="clamp.html">Clamp()</a>
+          <a href="container-queries.html">Container queries</a>
+          <a href="flexbox-layouts.html">Flexbox</a>
+          <a href="grid-layouts.html">Grid</a>
+          <a href="aspect-ratio.html">Aspect ratio</a>
+          <a href="exercises.html">Exercises</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero shell">
+        <div class="hero-copy">
+          <p class="eyebrow">CSS lesson series</p>
+          <h1>Responsive design, broken into focused pages.</h1>
+          <p class="lead">
+            Use this site to teach responsive thinking step by step. The index page introduces the
+            big idea, while each other page isolates one concept and its CSS file so students can
+            study one pattern at a time.
+          </p>
+          <div class="cta-row">
+            <a class="button button-primary" href="fluid-layouts.html">Start with fluid layouts</a>
+            <a class="button button-secondary" href="media-queries.html">Jump to media queries</a>
+          </div>
+        </div>
+        <aside class="hero-panel">
+          <h2>What students learn</h2>
+          <ul class="check-list">
+            <li>How layouts adapt to different viewport sizes</li>
+            <li>How media queries change styles at breakpoints</li>
+            <li>How clamp() helps sizes scale smoothly</li>
+            <li>How container queries adapt components to their own space</li>
+            <li>How flexbox, grid, and aspect ratio shape responsive layouts</li>
+            <li>How typography, images, and navigation respond gracefully</li>
+            <li>How to separate concerns across HTML and CSS files</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="shell section-block">
+        <div class="section-heading">
+          <p class="eyebrow">Lesson map</p>
+          <h2>Each concept gets its own page and stylesheet.</h2>
+        </div>
+        <div class="card-grid">
+          <a class="concept-card" href="fluid-layouts.html">
+            <span class="card-tag">Lesson 1</span>
+            <h3>Fluid layouts</h3>
+            <p>Learn percentage-based widths, flexible grids, and containers that breathe.</p>
+          </a>
+          <a class="concept-card" href="media-queries.html">
+            <span class="card-tag">Lesson 2</span>
+            <h3>Media queries</h3>
+            <p>Use breakpoints to change the layout as the screen gets wider or narrower.</p>
+          </a>
+          <a class="concept-card" href="responsive-typography.html">
+            <span class="card-tag">Lesson 3</span>
+            <h3>Typography</h3>
+            <p>Scale type so reading stays comfortable on phones, tablets, and desktops.</p>
+          </a>
+          <a class="concept-card" href="responsive-images.html">
+            <span class="card-tag">Lesson 4</span>
+            <h3>Images</h3>
+            <p>Keep media flexible with modern CSS so images never break the layout.</p>
+          </a>
+          <a class="concept-card" href="navigation-patterns.html">
+            <span class="card-tag">Lesson 5</span>
+            <h3>Navigation</h3>
+            <p>Show common responsive navigation patterns and how they reorganize on smaller screens.</p>
+          </a>
+          <a class="concept-card" href="clamp.html">
+            <span class="card-tag">Lesson 6</span>
+            <h3>Clamp()</h3>
+            <p>Teach fluid sizing with one CSS function that sets minimum, preferred, and maximum values.</p>
+          </a>
+          <a class="concept-card" href="container-queries.html">
+            <span class="card-tag">Lesson 7</span>
+            <h3>Container queries</h3>
+            <p>Show how components can respond to their own container instead of only the viewport.</p>
+          </a>
+          <a class="concept-card" href="flexbox-layouts.html">
+            <span class="card-tag">Lesson 8</span>
+            <h3>Flexbox</h3>
+            <p>Demonstrate one-dimensional alignment, wrapping, and spacing in responsive rows.</p>
+          </a>
+          <a class="concept-card" href="grid-layouts.html">
+            <span class="card-tag">Lesson 9</span>
+            <h3>Grid</h3>
+            <p>Show how rows and columns can adapt together with a responsive grid system.</p>
+          </a>
+          <a class="concept-card" href="aspect-ratio.html">
+            <span class="card-tag">Lesson 10</span>
+            <h3>Aspect ratio</h3>
+            <p>Teach how components keep a stable shape without fixed heights.</p>
+          </a>
+          <a class="concept-card" href="exercises.html">
+            <span class="card-tag">Practice</span>
+            <h3>Exercises + capstone</h3>
+            <p>Apply each lesson with guided tasks and build one complete responsive multi-page site.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <p>Built for teaching responsive design concepts in separate, focused CSS files.</p>
+    </footer>
+  </body>
+</html>
