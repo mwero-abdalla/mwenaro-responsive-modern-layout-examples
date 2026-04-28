@@ -1,0 +1,27 @@
+.fluid-demo {
+  min-height: 280px;
+  position: relative;
+  overflow: hidden;
+}
+
+.fluid-demo::before,
+.fluid-demo::after {
+  content: "";
+  position: absolute;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.1);
+}
+
+.fluid-demo::before {
+  inset: 20px auto auto 20px;
+  width: min(50%, 240px);
+  height: 90px;
+}
+
+.fluid-demo::after {
+  right: 20px;
+  bottom: 20px;
+  width: min(62%, 330px);
+  height: 120px;
+}
