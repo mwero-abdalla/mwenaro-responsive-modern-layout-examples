@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clamp() | Responsive Design Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/clamp.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-bar">
+        <a class="brand" href="index.html">Responsive Design Lab</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Overview</a>
+          <a href="fluid-layouts.html">Fluid layouts</a>
+          <a href="media-queries.html">Media queries</a>
+          <a href="responsive-typography.html">Typography</a>
+          <a href="responsive-images.html">Images</a>
+          <a href="navigation-patterns.html">Navigation</a>
+          <a aria-current="page" href="clamp.html">Clamp()</a>
+          <a href="container-queries.html">Container queries</a>
+          <a href="flexbox-layouts.html">Flexbox</a>
+          <a href="grid-layouts.html">Grid</a>
+          <a href="aspect-ratio.html">Aspect ratio</a>
+          <a href="exercises.html">Exercises</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="lesson-page shell">
+      <section class="lesson-hero">
+        <p class="eyebrow">Lesson 6</p>
+        <h1>Clamp()</h1>
+        <p class="lead">
+          Use clamp() to make sizes grow and shrink within a safe range so headings and spacing stay
+          usable across screen sizes.
+        </p>
+      </section>
+
+      <div class="lesson-grid">
+        <article class="lesson-card">
+          <h2>What clamp() does</h2>
+          <ul>
+            <li>Sets a minimum, preferred, and maximum value in one line.</li>
+            <li>Helps type and spacing scale smoothly between breakpoints.</li>
+            <li>Reduces the need for lots of small media-query tweaks.</li>
+          </ul>
+        </article>
+        <aside class="lesson-note">
+          <h2>Teaching angle</h2>
+          <p>
+            Students can compare a fixed size with a clamped size to see the difference right away.
+          </p>
+        </aside>
+      </div>
+
+      <section class="lesson-card" style="margin-top: 1rem;">
+        <h2>Clamp demo</h2>
+        <div class="lesson-demo clamp-demo">
+          <div>
+            <div class="value">clamp(1.5rem, 5vw, 4rem)</div>
+            <p class="note">The text grows fluidly, but never gets too small or too large.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

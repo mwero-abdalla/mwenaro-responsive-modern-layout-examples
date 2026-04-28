@@ -1,0 +1,24 @@
+.clamp-demo {
+  min-height: 300px;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background:
+    radial-gradient(circle at top, rgba(15, 118, 110, 0.2), transparent 40%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(225, 245, 243, 0.95));
+}
+
+.clamp-demo .value {
+  font-size: clamp(1.5rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: var(--accent-strong);
+}
+
+.clamp-demo .note {
+  margin-top: 0.75rem;
+  max-width: 24ch;
+  text-align: center;
+  color: var(--muted);
+}
